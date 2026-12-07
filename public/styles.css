@@ -1,18 +1,17 @@
 /* Shared brand tokens. Change these after you agree on your brand direction.
    Both the storefront and the live style guide use this file. */
 :root {
-  --color-paper: #f6f5f0;
+  --color-paper: #efe8ff;
   --color-ink: #171a18;
   --color-muted: #5a615b;
   --color-line: #d1d5cc;
-  --color-accent: #e3ef56;
-  --color-soft: #e8eae1;
+  --color-accent: #fff36b;
+  --color-soft: #f6f3ff;
   --color-white: #fff;
   --color-danger: #992e28;
   --font-body:
     system-ui, -apple-system, blinkmacsystemfont, "Segoe UI", sans-serif;
-  --font-display:
-    system-ui, -apple-system, blinkmacsystemfont, "Segoe UI", sans-serif;
+  --font-display: georgia, "Times New Roman", serif;
   --font-mono: ui-monospace, sfmono-regular, consolas, monospace;
   --space-1: 0.5rem;
   --space-2: 1rem;
@@ -258,13 +257,24 @@ p + p {
   display: grid;
   grid-template-columns: 1.13fr 1fr;
   gap: clamp(3rem, 7vw, 8rem);
-  padding-block: var(--space-5) 5rem;
+  padding: var(--space-5);
   align-items: start;
+  background: linear-gradient(
+    135deg,
+    transparent 68%,
+    #815fff 68% 82%,
+    #fff36b 82%
+  );
+  background-color: #171a18;
+  color: var(--color-paper);
+  box-shadow: 14px 14px 0 var(--color-accent);
+  margin-block: 2rem 4rem;
 }
 
 .product-visual {
   position: relative;
   background: var(--color-soft);
+  color: var(--color-ink);
 }
 
 .visual-label {
@@ -307,6 +317,7 @@ p + p {
 
 .product-information h1 {
   margin-top: 1.6rem;
+  color: var(--color-paper);
 }
 
 .product-intro {
@@ -319,7 +330,6 @@ p + p {
 .product-description {
   margin-top: 0.6rem;
   font-size: 0.88rem;
-  max-width: 430px;
 }
 
 .price-row {
@@ -377,6 +387,13 @@ legend {
   margin-top: 1rem;
 }
 
+.practice-choice input {
+  width: 1.1rem;
+  height: 1.1rem;
+  margin: 0.15rem 0 0;
+  accent-color: var(--color-ink);
+}
+
 .size-option {
   position: relative;
   cursor: pointer;
@@ -397,6 +414,7 @@ legend {
   min-height: 3.2rem;
   border: 1px solid var(--color-line);
   background: var(--color-paper);
+  color: var(--color-ink);
   font-size: 0.83rem;
   transition:
     background 150ms ease,
@@ -475,6 +493,33 @@ legend {
   margin-top: 1.4rem;
 }
 
+.styling-tip {
+  display: grid;
+  gap: 0.3rem;
+  margin-top: 1.25rem;
+  padding: 0.9rem 1rem;
+  border-left: 4px solid var(--color-accent);
+  background: var(--color-soft);
+  color: var(--color-ink);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.styling-tip strong {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.68rem;
+}
+
+.practice-choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  margin-top: 1rem;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
 .demo-disclaimer {
   font-size: 0.68rem;
   line-height: 1.65;
@@ -505,6 +550,29 @@ legend {
   margin: 0;
   font-weight: 500;
   text-align: right;
+}
+
+.product-section .muted,
+.product-section .field-help,
+.product-section .micro-label {
+  color: #ddd8eb;
+}
+
+.product-section .status-dot {
+  background: var(--color-accent);
+}
+
+.product-section .button-primary {
+  background: var(--color-accent);
+  color: var(--color-ink);
+  border-color: var(--color-accent);
+  box-shadow: 7px 7px 0 #815fff;
+}
+
+.product-section .button-primary:hover {
+  background: var(--color-paper);
+  border-color: var(--color-paper);
+  box-shadow: 7px 7px 0 #815fff;
 }
 
 .bag-section {

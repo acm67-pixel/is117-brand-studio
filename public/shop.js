@@ -9,6 +9,8 @@
   const bagStatus = document.querySelector("#bag-status");
   const bagItems = document.querySelector("#bag-items");
   const clearBag = document.querySelector("#clear-bag");
+  const practiceChoice = document.querySelector("#practice-choice");
+  const addButtonLabel = document.querySelector("#add-button-label");
   const sizes = ["S", "M", "L", "XL"];
   const bag = [];
 
@@ -49,6 +51,12 @@
     form.querySelectorAll('input[name="size"]').forEach((input) => {
       input.removeAttribute("aria-invalid");
     });
+  });
+
+  practiceChoice?.addEventListener("change", () => {
+    addButtonLabel.textContent = practiceChoice.checked
+      ? "Add for team practice"
+      : "Add to demo bag";
   });
 
   clearBag.addEventListener("click", () => {

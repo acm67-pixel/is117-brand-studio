@@ -36,7 +36,7 @@ test("positive: a shopper can choose sizes, add items, and empty the demo bag", 
   await expect(page.locator("#bag-count")).toHaveText("0");
 });
 
-test("keyboard: the skip link reaches main and the size controls work without a mouse", async ({
+test("keyboard: the skip link, size controls, and practice choice work without a mouse", async ({
   page,
 }) => {
   await page.goto("/");
@@ -49,6 +49,12 @@ test("keyboard: the skip link reaches main and the size controls work without a 
   await page.keyboard.press("Space");
   await page.keyboard.press("ArrowRight");
   await expect(page.locator('input[name="size"][value="M"]')).toBeChecked();
+  await page.keyboard.press("Tab");
+  await expect(
+    page.getByRole("checkbox", {
+      name: "I’m choosing this for team practice.",
+    }),
+  ).toBeFocused();
   await page.keyboard.press("Tab");
   await expect(
     page.getByRole("button", { name: "Add to demo bag", exact: true }),

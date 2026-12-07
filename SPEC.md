@@ -6,10 +6,12 @@ This is the durable agreement between the learner and agent. Keep it concise and
 
 ## Current stage
 
-- Stage: Baseline ready to try; brand decisions pending.
+- - Stage: Baseline tried; feature setup complete; brand decisions pending.
 - Current feature: `BRAND-001` — first branded storefront and live style guide.
-- Status: Pending learner scope agreement.
-- Next small decision: Confirm the first slice after trying the neutral storefront.
+- Status: Approved by the learner to keep and merge.
+- Next small decision: Choose a concrete wearing situation and need for the primary audience.
+- Branch: `feature/brand-001`
+- Issue: https://github.com/acm67-pixel/is117-brand-studio/issues/1
 
 ## Product boundary
 
@@ -19,24 +21,24 @@ The product is the same white T-shirt throughout the comparison. The baseline of
 
 The primary need guides the page. Give the secondary card one contrasting need to check that same page; keep both cards brief.
 
-| Tiny card                             | Primary audience          | Secondary audience        |
-| ------------------------------------- | ------------------------- | ------------------------- |
-| Person in a concrete situation        | Not chosen yet            | Not chosen yet            |
-| Goal or meaning they seek             | Not chosen yet            | Not chosen yet            |
-| Concern before choosing               | Not chosen yet            | Not chosen yet            |
-| What the page should help them decide | Not chosen yet            | Not chosen yet            |
-| Evidence or assumption                | Assumption; not validated | Assumption; not validated |
+| Tiny card                             | Primary audience                                                           | Secondary audience                              |
+| ------------------------------------- | -------------------------------------------------------------------------- | ----------------------------------------------- |
+| Person in a concrete situation        | A professional gamer preparing for team practice                           | A casual viewer choosing a low-key everyday tee |
+| Goal or meaning they seek             | Team belonging and readiness                                               | Everyday versatility and personal ease          |
+| Concern before choosing               | Whether the shirt fits the team-practice moment                            | Whether the design is too team-specific         |
+| What the page should help them decide | Whether this shirt expresses team belonging and readiness                  | Whether the shirt can work beyond team practice |
+| Evidence or assumption                | Assumption; not validated. Learner reason: “You can't win without a team.” | Assumption; not validated                       |
 
 ## Early brand brief
 
-| Decision                                 | Agreement      |
-| ---------------------------------------- | -------------- |
-| Brand name                               | Not chosen yet |
-| One-sentence promise                     | Not chosen yet |
-| Primary archetype: the brand's character | Not chosen yet |
-| Three voice traits                       | Not chosen yet |
-| One example line in this voice           | Not chosen yet |
-| Learner's predicted audience effect      | Not chosen yet |
+| Decision                                 | Agreement                                   |
+| ---------------------------------------- | ------------------------------------------- |
+| Brand name                               | Squad Goals                                 |
+| One-sentence promise                     | Be ready for any challenge that awaits you. |
+| Primary archetype: the brand's character | Hero                                        |
+| Three voice traits                       | Confident, Motivating, Bold                 |
+| One example line in this voice           | Get ready. Take the first move.             |
+| Learner's predicted audience effect      | Inspiration                                 |
 
 ## Visual decision
 
@@ -44,25 +46,25 @@ Compare two small hero previews before building the whole page. Hold the product
 
 A simple original SVG wordmark is enough. Show small-size and one-color presentations; they may use the same asset when it works.
 
-| Item                                              | Agreement or evidence |
-| ------------------------------------------------- | --------------------- |
-| Shared headline / support / action                | Not chosen yet        |
-| Modernist preview, reference, and annotations     | Not chosen yet        |
-| Postmodernist preview, reference, and annotations | Not chosen yet        |
-| Chosen direction and reason                       | Not chosen yet        |
-| Original SVG logo                                 | Not chosen yet        |
-| Monochrome and small-size variants                | Not chosen yet        |
-| Logo review at actual use size                    | Not checked yet       |
-| Shared palette, typography, spacing, and assets   | Not chosen yet        |
+| Item                                              | Agreement or evidence                                                                                                                            |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Shared headline / support / action                | “Get ready. Take the first move.” / “Be ready for any challenge that awaits you.” / “Choose a size”                                              |
+| Modernist preview, reference, and annotations     | [Modernist hero](public/explorations/modernist.html); Edward McKnight Kauffer, drawing, 1934, V and A Museum no. E.3770-2004                     |
+| Postmodernist preview, reference, and annotations | [Postmodernist hero](public/explorations/postmodernist.html); Super lamp prototype, Martine Bedin for Memphis, 1981, V and A Museum no. M.1-2011 |
+| Chosen direction and reason                       | Postmodernist. The learner chose the action because it gets the visitor “amped to face the challenge.”                                           |
+| Original SVG logo                                 | Kept: Squad Goals original SVG wordmark                                                                                                          |
+| Monochrome and small-size variants                | Reviewed in the live style guide at 110px and with a one-color presentation                                                                      |
+| Logo review at actual use size                    | Reviewed in the storefront header and live style guide                                                                                           |
+| Shared palette, typography, spacing, and assets   | Postmodernist palette, Georgia display type, shared `styles.css`, and shared wordmark asset                                                      |
 
 ## Ethical persuasion
 
 Choose two applications that help the visitor make a voluntary, informed decision. Record their real implementation and mechanism rather than a principle name alone. Required size selection or validation alone does not establish consistency. Do not invent social proof, scarcity, authority, or product facts.
 
-| Principle      | Actual copy or interaction | Visitor benefit / factual support |
-| -------------- | -------------------------- | --------------------------------- |
-| Not chosen yet | Not chosen yet             | Not chosen yet                    |
-| Not chosen yet | Not chosen yet             | Not chosen yet                    |
+| Principle   | Actual copy or interaction                                                                                 | Visitor benefit / factual support                                                                       |
+| ----------- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Reciprocity | Free styling tip: keep the tee simple for everyday wear or add a visible team color for practice           | Learner benefit: helps the visitor decide whether the tee fits team practice and everyday wear          |
+| Consistency | Optional “I’m choosing this for team practice” checkbox changes the next action to “Add for team practice” | A voluntary prior choice follows into a relevant next step; no required enrollment or unsupported claim |
 
 ## BRAND-001 — first branded storefront and live style guide
 
@@ -82,9 +84,9 @@ Keep when:
 
 Write a short result and link only evidence that exists. A passing browser check is evidence for its assertions, not customer research or proof of full accessibility.
 
-| Spec ID   | Files           | Issue / PR      | Actual checks and observations            |
-| --------- | --------------- | --------------- | ----------------------------------------- |
-| BRAND-001 | Not changed yet | Not created yet | Not run yet; learner observations pending |
+| Spec ID   | Files                                                                                                                                                                                                                                    | Issue / PR                                                                                         | Actual checks and observations                                                                                                                                                                                            |
+| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| BRAND-001 | [public/index.html](public/index.html), [public/styles.css](public/styles.css), [public/assets/wordmark.svg](public/assets/wordmark.svg), [public/styleguide.html](public/styleguide.html), [public/explorations/](public/explorations/) | [Issue #1](https://github.com/acm67-pixel/is117-brand-studio/issues/1), branch `feature/brand-001` | Final `npm run check` passed 7 server tests and 10 Chromium browser tests. Learner reported the revised page had “more visuals,” tab focus reached the team-practice checkbox, the narrow size controls were readable, and unselected size letters are readable in black. Saving `public/` files already triggers real-time browser refresh in development mode |
 
 ## Later
 

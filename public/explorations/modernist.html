@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Squad Goals — Modernist hero direction</title>
+    <link rel="stylesheet" href="exploration.css" />
+    <style>
+      .modernist {
+        background: #e6ebdf;
+      }
+
+      .modernist .exploration-hero {
+        display: grid;
+        grid-template-columns: 0.9fr 1.1fr;
+        align-items: center;
+        gap: 3rem;
+        padding: 2.5rem;
+        background: #f7f8f3;
+        border: 1px solid #171a18;
+      }
+
+      .modernist .exploration-copy {
+        order: -1;
+      }
+
+      .modernist .exploration-copy h1 {
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 900;
+      }
+
+      .modernist .exploration-action {
+        background: #171a18;
+        color: #fff;
+      }
+
+      @media (max-width: 700px) {
+        .modernist .exploration-hero {
+          grid-template-columns: 1fr;
+          gap: 1.25rem;
+          padding: 1.25rem;
+        }
+
+        .modernist .exploration-product {
+          justify-self: end;
+        }
+      }
+    </style>
+  </head>
+  <body class="exploration-shell modernist">
+    <header class="exploration-header">
+      <a href="../index.html">Squad Goals</a>
+      <span>Modernist exploration</span>
+    </header>
+    <main>
+      <section class="exploration-hero" aria-labelledby="modernist-title">
+        <img
+          class="exploration-product"
+          src="../assets/white-shirt.svg"
+          alt="Plain white short-sleeved T-shirt"
+        />
+        <div class="exploration-copy">
+          <h1 id="modernist-title">Get ready. Take the first move.</h1>
+          <p>Be ready for any challenge that awaits you.</p>
+          <a class="exploration-action" href="../index.html#product-form"
+            >Choose a size</a
+          >
+        </div>
+      </section>
+      <div class="exploration-facts">
+        <span>One white T-shirt</span>
+        <span>Color: white</span>
+        <span>Fictional demo price: $28 USD</span>
+      </div>
+      <aside class="exploration-notes" aria-labelledby="modernist-notes-title">
+        <h2 id="modernist-notes-title">Design notes</h2>
+        <ul>
+          <li>
+            Reference: Edward McKnight Kauffer, drawing, 1934, V and A Museum
+            no. E.3770-2004.
+            <a href="https://www.vam.ac.uk/articles/what-was-modernism"
+              >V and A Modernism source</a
+            >
+          </li>
+          <li>
+            Strong grid, high-contrast hierarchy, and a functional black action
+            follow Modernist clarity and “form follows function.”
+          </li>
+          <li>
+            Intended effect: makes team readiness feel focused and immediate.
+          </li>
+          <li>
+            Risk: the severe hierarchy could feel distant rather than
+            motivating.
+          </li>
+        </ul>
+      </aside>
+    </main>
+  </body>
+</html>

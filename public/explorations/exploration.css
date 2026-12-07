@@ -1,0 +1,131 @@
+.exploration-shell {
+  min-height: 100vh;
+  padding: 1.25rem;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  color: #171a18;
+  background: #f5f2ea;
+}
+
+.exploration-shell * {
+  box-sizing: border-box;
+}
+
+.exploration-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0.75rem 0 1.25rem;
+  border-bottom: 1px solid currentcolor;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.exploration-header a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.exploration-hero {
+  max-width: 1180px;
+  min-height: 620px;
+  margin: 1.25rem auto 0;
+  position: relative;
+}
+
+.exploration-product {
+  width: min(46%, 480px);
+  height: auto;
+  object-fit: contain;
+}
+
+.exploration-copy h1 {
+  max-width: 740px;
+  margin: 0;
+  font-size: clamp(3.4rem, 8vw, 7.5rem);
+  line-height: 0.88;
+  letter-spacing: -0.075em;
+}
+
+.exploration-copy p {
+  max-width: 440px;
+  margin: 1.25rem 0 0;
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  line-height: 1.5;
+}
+
+.exploration-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.1rem;
+  border: 2px solid #171a18;
+  font-weight: 800;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.exploration-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  max-width: 1180px;
+  margin: 1.25rem auto 0;
+  padding: 0.8rem 0;
+  border-top: 1px solid currentcolor;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.exploration-notes {
+  max-width: 1180px;
+  margin: 1.25rem auto 0;
+  padding: 1.25rem;
+  border: 1px solid currentcolor;
+  background: #fff;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.exploration-notes h2 {
+  margin: 0 0 0.65rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.exploration-notes ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+@media (width <= 700px) {
+  .exploration-shell {
+    padding: 0.75rem;
+  }
+
+  .exploration-hero {
+    min-height: 0;
+  }
+
+  .exploration-product {
+    width: 68%;
+  }
+
+  .exploration-copy h1 {
+    font-size: clamp(3rem, 15vw, 5rem);
+  }
+}
