@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Squad Goals — Postmodernist hero direction</title>
+    <link rel="stylesheet" href="exploration.css" />
+    <style>
+      .postmodernist {
+        background:
+          linear-gradient(135deg, transparent 72%, #ff6b35 72%), #efe8ff;
+      }
+
+      .postmodernist .exploration-hero {
+        min-height: 660px;
+        padding: 2.5rem;
+        border: 4px solid #171a18;
+        background: #fff36b;
+        box-shadow: 18px 18px 0 #171a18;
+      }
+
+      .postmodernist .exploration-copy {
+        position: relative;
+        z-index: 2;
+        width: 64%;
+      }
+
+      .postmodernist .exploration-copy h1 {
+        font-family: Georgia, "Times New Roman", serif;
+        font-style: italic;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+
+      .postmodernist .exploration-product {
+        position: absolute;
+        right: 2.5rem;
+        bottom: 1.5rem;
+        z-index: 1;
+        width: 44%;
+        transform: rotate(5deg);
+      }
+
+      .postmodernist .exploration-action {
+        background: #815fff;
+        color: #fff;
+        border-color: #171a18;
+        box-shadow: 7px 7px 0 #171a18;
+      }
+
+      @media (max-width: 700px) {
+        .postmodernist .exploration-hero {
+          min-height: 620px;
+          padding: 1.25rem;
+          box-shadow: 8px 8px 0 #171a18;
+        }
+
+        .postmodernist .exploration-copy {
+          width: 100%;
+        }
+
+        .postmodernist .exploration-product {
+          right: 0.5rem;
+          bottom: 0.75rem;
+          width: 58%;
+        }
+      }
+    </style>
+  </head>
+  <body class="exploration-shell postmodernist">
+    <header class="exploration-header">
+      <a href="../index.html">Squad Goals</a>
+      <span>Postmodernist exploration</span>
+    </header>
+    <main>
+      <section class="exploration-hero" aria-labelledby="postmodernist-title">
+        <div class="exploration-copy">
+          <h1 id="postmodernist-title">Get ready. Take the first move.</h1>
+          <p>Be ready for any challenge that awaits you.</p>
+          <a class="exploration-action" href="../index.html#product-form"
+            >Choose a size</a
+          >
+        </div>
+        <img
+          class="exploration-product"
+          src="../assets/white-shirt.svg"
+          alt="Plain white short-sleeved T-shirt"
+        />
+      </section>
+      <div class="exploration-facts">
+        <span>One white T-shirt</span>
+        <span>Color: white</span>
+        <span>Fictional demo price: $28 USD</span>
+      </div>
+      <aside
+        class="exploration-notes"
+        aria-labelledby="postmodernist-notes-title"
+      >
+        <h2 id="postmodernist-notes-title">Design notes</h2>
+        <ul>
+          <li>
+            Reference: Super lamp prototype, Martine Bedin for Memphis, 1981, V
+            and A Museum no. M.1-2011.
+            <a href="https://www.vam.ac.uk/articles/what-is-postmodernism"
+              >V and A Postmodernism source</a
+            >
+          </li>
+          <li>
+            Quoted serif/sans contrast, playful diagonal color, offset shadow,
+            and an angled product layer use theatrical complexity and
+            juxtaposition.
+          </li>
+          <li>
+            Intended effect: makes team readiness feel energetic and self-aware.
+          </li>
+          <li>
+            Risk: visual exaggeration could make the message feel less serious
+            or harder to scan.
+          </li>
+        </ul>
+      </aside>
+    </main>
+  </body>
+</html>
