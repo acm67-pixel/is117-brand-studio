@@ -6,10 +6,10 @@ This is the durable agreement between the learner and agent. Keep it concise and
 
 ## Current stage
 
-- - Stage: Baseline tried; feature setup complete; brand decisions pending.
+- Stage: BRAND-001 kept and merged.
 - Current feature: `BRAND-001` — first branded storefront and live style guide.
-- Status: Approved by the learner to keep and merge.
-- Next small decision: Choose a concrete wearing situation and need for the primary audience.
+- Status: Kept and merged into `main`; merge verified at commit `6c4d180`.
+- Next small decision: No follow-up selected; choose one optional next cycle.
 - Branch: `feature/brand-001`
 - Issue: https://github.com/acm67-pixel/is117-brand-studio/issues/1
 
@@ -84,9 +84,9 @@ Keep when:
 
 Write a short result and link only evidence that exists. A passing browser check is evidence for its assertions, not customer research or proof of full accessibility.
 
-| Spec ID   | Files                                                                                                                                                                                                                                    | Issue / PR                                                                                         | Actual checks and observations                                                                                                                                                                                            |
-| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| BRAND-001 | [public/index.html](public/index.html), [public/styles.css](public/styles.css), [public/assets/wordmark.svg](public/assets/wordmark.svg), [public/styleguide.html](public/styleguide.html), [public/explorations/](public/explorations/) | [Issue #1](https://github.com/acm67-pixel/is117-brand-studio/issues/1), branch `feature/brand-001` | Final `npm run check` passed 7 server tests and 10 Chromium browser tests. Learner reported the revised page had “more visuals,” tab focus reached the team-practice checkbox, the narrow size controls were readable, and unselected size letters are readable in black. Saving `public/` files already triggers real-time browser refresh in development mode |
+| Spec ID   | Files                                                                                                                                                                                                                                    | Issue / PR                                                                                                                                                            | Actual checks and observations                                                                                                                                                                                                                                                                                                                                  |
+| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| BRAND-001 | [public/index.html](public/index.html), [public/styles.css](public/styles.css), [public/assets/wordmark.svg](public/assets/wordmark.svg), [public/styleguide.html](public/styleguide.html), [public/explorations/](public/explorations/) | [Issue #1](https://github.com/acm67-pixel/is117-brand-studio/issues/1), [PR #2](https://github.com/acm67-pixel/is117-brand-studio/pull/2), merged at commit `6c4d180` | Final `npm run check` passed 7 server tests and 10 Chromium browser tests. Learner reported the revised page had “more visuals,” tab focus reached the team-practice checkbox, the narrow size controls were readable, and unselected size letters are readable in black. Saving `public/` files already triggers real-time browser refresh in development mode |
 
 ## Later
 
